@@ -1,0 +1,35 @@
+# Build and install artifacts
+build/
+install/
+log/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+*.egg-info/
+dist/
+
+# VS Code
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs
+build_log.txt
+
+# Generated frames
+frames_*.gv
+frames_*.pdf
+
+# Ignore any large binary images or outputs
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
